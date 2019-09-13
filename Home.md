@@ -1,1 +1,1 @@
-Welcome to the Where-Should-We-Meet wiki!
+Welcome to the Meet Me In The Middle wiki!
