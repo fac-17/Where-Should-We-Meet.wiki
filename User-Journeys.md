@@ -1,8 +1,10 @@
 ## Main User Journey 
+
 As a user, I want to find a convenient, suitable place to meet my friend in 
 an easy and unanimous way. 
 
 ## Supporting User Journey 
+
 As a user, I want to understand what this app is doing. 
 
 As a user, I want to be able to create an event that suits the occasion.
