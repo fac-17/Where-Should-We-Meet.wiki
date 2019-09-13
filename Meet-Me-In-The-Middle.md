@@ -7,20 +7,6 @@ Initial idea [Where should we meet? #7](https://github.com/fac-17/student-projec
 ![](https://i.imgur.com/xJ861yL.png)
 ![](https://i.imgur.com/dKNKF8o.png)
 
-## User Journeys 
-### Main User Journey 
-As a user, I want to find a convenient, suitable place to meet my friend in 
-an easy and unanimous way. 
-
-### Supporting User Journey 
-- As a user, I want to understand what this app is doing. 
-- As a user, I want to be able to create an event that suits the occasion.
-- As a user, I want to be able to invite the person I'm meeting to the app.
-- As a user, I want to find a location that is half way between me and my friend(s). 
-- As a user, I want to be shown my travel and arrival time.
-- As a user, I want to be given a variety of venue options to choose from.
-- As a user, I would like to be able to filter my results to fit my budget.
-- As a user, I want to choose between different route/transport options to get to the venue. 
 
 ### User Stories 
 **Onboarding Page**
