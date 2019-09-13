@@ -1,1 +1,41 @@
-m
+
+## Onboarding Page
+- As a user, I want the onboarding to be concise and understandable.
+- As a user I want to see a description of the app and be guided through the steps where necessary
+- As a user, I want a button to take me to the next section quickly
+
+## Event Creation Form (user A)
+- As a user, I want to select the occassion (date, friends, work)
+- As a user, I want to be able to input time and date 
+- As a user, I want to select the vibe/style of the meeting venue
+- As a user, I want to be able to input my location either by postcode or have the app automatically pick my location(gps)
+- As a user, I want to be able to know if I filled in the form correctly, and receive a notification if it was incorrect.
+- As a user, If my even form was submitted correctly, I want to see confirmation that my event was created, and only then see a link to share my event.
+- As a user, I want to have a clear and simple way to share the event with my friend.
+
+## Location Input Form (user B)
+- As a user, I want to get the event information provided by user A 
+- As a user, I want to know why I am asked to provide my postcode
+- As a user, I need to be able to input my postcode
+- as a user, i need to validate my form when i'm done
+- As a user, I want to be able to change my departure location after confirmation
+
+## Location/Venue choices
+- As a user, I want to be able to browse my options without having to make a decision straight away.
+- As a user, I want to be able to find out more information about every option.
+- As a user, I want to pick the options I like.
+- As a user, I want to remove the options I don't like.
+- As a user, I only want to be asked once for my prefered location/venue
+- As a user, I want to validate my choices
+
+## Final Venue Confirmation (chosen by app) and Route suggestions
+- As a user, I want to be notified as soon as a venue has been selected by the computer
+- As a user, I want to be able to see more information about the venue 
+- As a user, I want to compare the price and travel/departure time of different route options 
+- As a user, I want to select between different types of transport 
+- As a user, I want to be able to click on any route to see more info.
+
+## Route Description
+- As a user, I want to see a step by step route description
+- As a user, I want to be able to go back and view other routes.
+- As a user, I want to be able to go back to choose another route option
