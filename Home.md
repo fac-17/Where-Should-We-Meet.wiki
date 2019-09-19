@@ -9,6 +9,8 @@ Here are the contents of our wiki:
 * [User Journeys](https://github.com/fac-17/Where-Should-We-Meet/wiki/User-Journeys)
 * [User Stories](https://github.com/fac-17/Where-Should-We-Meet/wiki/User-Stories)
 * [Design Sprint](https://github.com/fac-17/Where-Should-We-Meet/wiki/Design-Sprint)
+* [Tech Stack](https://github.com/fac-17/Where-Should-We-Meet/wiki/Tech-Stack)
+* [Dependencies](https://github.com/fac-17/Where-Should-We-Meet/wiki/Dependencies)
 * [Build Sprint 1](https://github.com/fac-17/Where-Should-We-Meet/wiki/Build-Sprint-1)
 * [Build Sprint 2](https://github.com/fac-17/Where-Should-We-Meet/wiki/Build-Sprint-2)
 
