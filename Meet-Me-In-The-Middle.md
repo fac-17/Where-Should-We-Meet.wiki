@@ -14,14 +14,5 @@
 - How to copy a link to user's clipboard when clicking a button
 - How to share a link inside an app(social media sharing)
 
-## Roles:
-UX/UI - Reuben (assist by Sarah)
-DevOps - Leonie (assist by Georgia)
-Scrum - Sarah (assist by Leonie)
-QA - Georgia (assist by Reuben)
 
-## Stretch Goals
-- Add events to calendar.
-- Link to functional mapping app.
-- repo -> ThinkBig-OutlinesOfAppImpact.md
-- Autofill 
+
