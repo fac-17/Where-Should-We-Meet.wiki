@@ -1,6 +1,10 @@
 ## Leonie
 [@laleonie](https://github.com/laleonie)
 
+Media producer turned web developer, with a growth mindset, agency background and passion for building meaningful digital experiences. Before joining FAC, I've produced content for brands, corporates and charities, gathering extensive experience in client, team and project management. I thoroughly enjoy the analytical and creative challenge of solving real-world problems with code and developing solutions from a user-centric perspective. 
+
+After working in the industry for a few years, I changed my career path from producing st
+
 ## Reuben
 [@reubengt](https://github.com/reubengt)
 
