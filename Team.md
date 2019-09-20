@@ -7,6 +7,11 @@
 ## Sarah
 [@sarahyjja](https://github.com/sarahyjja)
 
+I am a woman with a lot of imagination and big dreams. I’m a graphic designer; an art director; and now, thanks to Founders and Coders, a crafter. Can I define myself as a designer with a big D? Hopefully.
+I have skills in my toolbelt that I’m looking forward to combining together to bring a powerful output to my community, society and the world.
+As a person, my teams say I am humorous, open and supportive. When I work in a team I am able to inspire and encourage my teammates.
+I’m passionate about finding, prototyping and developing good ideas into projects and bringing them to life within agile teams to share our forces and build an amazing product!
+
 ## Georgia
 [@georgiamshaw](https://github.com/georgiamshaw)
 
