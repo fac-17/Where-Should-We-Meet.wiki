@@ -1,13 +1,13 @@
 You can find a breakdown of these four roles as provided by Founders & Coders [here.](https://github.com/foundersandcoders/london-programme/blob/master/course/weeks-10-18/project-roles.md) 
 
 ## Scrum Master
-[Gregor](https://github.com/albadylic)
+[@sarahyjja](https://github.com/sarahyjja)
 
 ## UX/UI Lead
-[Fran](https://github.com/frannyfra)
+[@reubengt](https://github.com/reubengt)
 
 ## DevOps Lead
-[Martha](https://github.com/mkatenolan)
+[@laleonie](https://github.com/laleonie)
 
 ## QA Lead
-[Sarah](https://github.com/sarahyjja)
+[@georgiamshaw](https://github.com/georgiamshaw)
