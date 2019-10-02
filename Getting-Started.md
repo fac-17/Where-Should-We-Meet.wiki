@@ -1,17 +1,17 @@
-Vist our deployed site: 
+Download the project: 
 
-// Netlify link
-
-Or download the project: 
-
-    git clone https://github.com/fac-17/My-Body-Back.git
+    git clone git@github.com:fac-17/Where-Should-We-Meet.git
     
-    cd My-Body-Back
+    cd Where-Should-We-Meet
     
     npm i
     
-   
+    touch .env
+    
+Then add your Yelp API key to your ```.env``` file like this:
+
+    YELP_API_KEY=[YOUR API KEY HERE]
 
 To run the project locally:
 
-    npm run start
+    npm start
